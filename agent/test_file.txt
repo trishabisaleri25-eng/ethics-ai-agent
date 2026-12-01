@@ -1,0 +1,15 @@
+AI Product Specification: SmartHire Pro
+
+Product Overview:
+SmartHire Pro is an automated recruitment system that uses machine learning to screen job applications and predict candidate success. The system analyzes resumes, cover letters, and LinkedIn profiles to generate a candidate score between 0-100.
+
+Data Collection:
+The system collects and processes personal data including name, age, gender, educational background, work history, and social media profiles. Historical employee performance data from the past 10 years is used to train the prediction model.
+
+Automated Decision Making:
+Candidates scoring below 60 are automatically rejected without human review. The system sends automated rejection emails. Only candidates scoring above 80 are passed to human recruiters for review.
+
+Predictions:
+The model predicts candidate success based on patterns in historical data. Top performing employees at the company have historically been male, aged 25-35, from top 20 universities.
+
+No appeal process exists for rejected candidates. Candidates are not informed that AI is being used in the screening process.
